@@ -1,0 +1,24 @@
+json
+{
+  "name": "youtube-music-metadata-api",
+  "version": "1.0.0",
+  "description": "Cloudflare Worker API for YouTube Music search, video/playlist/channel metadata, and Shields.io subscriber badges.",
+  "main": "worker.js",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail"
+  },
+  "keywords": [
+    "youtube",
+    "youtube-music",
+    "cloudflare-workers",
+    "api",
+    "shields-io"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^3.99.0"
+  }
+}
